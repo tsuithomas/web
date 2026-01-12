@@ -40,7 +40,7 @@ class Home extends React.Component {
     return(
       <div className="home">
         <div className="homeImg">
-          <img src="./image/home.jpg" alt="Japan" />
+          <img src={process.env.PUBLIC_URL + '/image/home.jpg'} alt="Japan" />
         </div>
         <div className="homeIntro">
           <p>My name is Thomas, and I am delighted to share a bit about myself on this personal website. As a devoted <b>Christian</b>, a proud <b>HongKonger</b>, and a dedicated <b>university student</b>, I am grateful to the Lord for showering His blessings upon me each day. Over the years, I have grown from an often frustrated teenager into a more mature individual, learning the importance of bringing joy to others and living a purposeful life.</p>
@@ -280,7 +280,7 @@ class Contact extends React.Component {
           : Connect with me on <a href="https://www.linkedin.com/in/thomas-tsui-554455252/" target="_blank" rel="noreferrer">Linkedin</a> for networking.</p>
         </div>
         <div className="contactPhoto">
-          <img src='./image/tree.jpeg' alt="Egg Tree" />
+          <img src={process.env.PUBLIC_URL + '/image/tree.jpeg'} alt="Egg Tree" />
         </div>
       </div>
     );
@@ -333,7 +333,7 @@ class App extends React.Component {
     const { isMenuVisible } = this.state;
     return (
       <div className="fullPage">
-        <BrowserRouter>
+        <BrowserRouter basename="/web">
           <nav className="navBar">
             <ul className="navName">
               <li className="navCap">
@@ -371,7 +371,7 @@ class App extends React.Component {
             </div>
           )}
           <div className="imageContainer">
-            <img src="/image/bible.png" alt="Bible" className="topPicture" />
+            <img src={process.env.PUBLIC_URL + '/image/bible.png'} alt="Bible" className="topPicture" />
             <div className="imageText">
               <ImageText />
             </div>
