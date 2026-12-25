@@ -1,0 +1,117 @@
+:root {
+  /* Palette — Warm Editorial Paper & Harbour Teal */
+  --bg: hsl(40, 33%, 97%);
+  --bg-subtle: hsl(39, 26%, 93%);
+  --surface: hsl(0, 0%, 100%);
+  --surface-elevated: hsl(40, 30%, 99%);
+  --surface-tint: hsl(175, 22%, 95%);
+
+  --ink: hsl(218, 16%, 13%);
+  --ink-secondary: hsl(216, 10%, 34%);
+  --ink-muted: hsl(215, 9%, 49%);
+
+  --accent: hsl(175, 53%, 24%);
+  --accent-hover: hsl(175, 56%, 19%);
+  --accent-soft: hsla(175, 53%, 24%, 0.09);
+  --accent-ink: hsl(40, 33%, 98%);
+
+  --warm: hsl(24, 58%, 45%);
+  --warm-soft: hsla(24, 58%, 45%, 0.1);
+  --star: hsl(37, 74%, 47%);
+
+  /* Faculty discipline tones (curated muted editorial inks) */
+  --tone-teal-bg: hsla(175, 50%, 26%, 0.1);
+  --tone-teal-ink: hsl(175, 54%, 23%);
+  --tone-amber-bg: hsla(34, 78%, 44%, 0.12);
+  --tone-amber-ink: hsl(30, 74%, 31%);
+  --tone-forest-bg: hsla(146, 40%, 32%, 0.11);
+  --tone-forest-ink: hsl(146, 44%, 25%);
+  --tone-terracotta-bg: hsla(14, 58%, 45%, 0.11);
+  --tone-terracotta-ink: hsl(14, 58%, 35%);
+  --tone-slate-bg: hsla(215, 42%, 38%, 0.11);
+  --tone-slate-ink: hsl(215, 46%, 30%);
+  --tone-stone-bg: hsla(30, 14%, 44%, 0.11);
+  --tone-stone-ink: hsl(30, 16%, 32%);
+
+  /* Borders & Depth */
+  --border: hsla(218, 18%, 14%, 0.09);
+  --border-strong: hsla(218, 18%, 14%, 0.17);
+  --nav-bg: hsla(40, 33%, 97%, 0.94);
+
+  --shadow-sm:
+    0 1px 2px hsla(218, 20%, 12%, 0.04),
+    0 2px 6px hsla(218, 20%, 12%, 0.03);
+  --shadow-md:
+    0 2px 6px hsla(218, 20%, 12%, 0.04),
+    0 12px 28px hsla(218, 20%, 12%, 0.07);
+  --shadow-lg:
+    0 6px 16px hsla(218, 20%, 12%, 0.06),
+    0 24px 48px hsla(218, 20%, 12%, 0.1);
+
+  /* Typography */
+  --font-display: 'Fraunces', Georgia, 'Times New Roman', serif;
+  --font-sans: 'Plus Jakarta Sans', -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif;
+  --font-mono: 'JetBrains Mono', ui-monospace, SFMono-Regular, Menlo, monospace;
+
+  /* Sizing & Rhythm */
+  --container-max: 1120px;
+  --container-narrow: 780px;
+  --nav-height: 70px;
+  --radius-sm: 8px;
+  --radius-md: 14px;
+  --radius-lg: 20px;
+  --radius-full: 999px;
+
+  /* Motion */
+  --ease-out: cubic-bezier(0.22, 1, 0.36, 1);
+  --duration-fast: 180ms;
+  --duration-med: 320ms;
+}
+
+[data-theme='dark'] {
+  --bg: hsl(216, 13%, 9%);
+  --bg-subtle: hsl(216, 12%, 13%);
+  --surface: hsl(216, 12%, 14%);
+  --surface-elevated: hsl(216, 11%, 17%);
+  --surface-tint: hsl(175, 18%, 15%);
+
+  --ink: hsl(40, 20%, 93%);
+  --ink-secondary: hsl(215, 10%, 73%);
+  --ink-muted: hsl(215, 8%, 56%);
+
+  --accent: hsl(173, 42%, 55%);
+  --accent-hover: hsl(173, 48%, 64%);
+  --accent-soft: hsla(173, 42%, 55%, 0.14);
+  --accent-ink: hsl(216, 14%, 9%);
+
+  --warm: hsl(28, 68%, 62%);
+  --warm-soft: hsla(28, 68%, 62%, 0.14);
+  --star: hsl(40, 82%, 60%);
+
+  --tone-teal-bg: hsla(173, 45%, 54%, 0.15);
+  --tone-teal-ink: hsl(173, 52%, 70%);
+  --tone-amber-bg: hsla(36, 78%, 58%, 0.15);
+  --tone-amber-ink: hsl(38, 84%, 72%);
+  --tone-forest-bg: hsla(146, 42%, 52%, 0.15);
+  --tone-forest-ink: hsl(146, 48%, 68%);
+  --tone-terracotta-bg: hsla(18, 66%, 58%, 0.15);
+  --tone-terracotta-ink: hsl(20, 72%, 72%);
+  --tone-slate-bg: hsla(212, 54%, 60%, 0.16);
+  --tone-slate-ink: hsl(212, 64%, 75%);
+  --tone-stone-bg: hsla(32, 16%, 60%, 0.15);
+  --tone-stone-ink: hsl(34, 22%, 74%);
+
+  --border: hsla(40, 20%, 92%, 0.09);
+  --border-strong: hsla(40, 20%, 92%, 0.18);
+  --nav-bg: hsla(216, 13%, 9%, 0.94);
+
+  --shadow-sm:
+    0 1px 2px hsla(0, 0%, 0%, 0.25),
+    0 2px 6px hsla(0, 0%, 0%, 0.2);
+  --shadow-md:
+    0 4px 12px hsla(0, 0%, 0%, 0.28),
+    0 16px 32px hsla(0, 0%, 0%, 0.28);
+  --shadow-lg:
+    0 8px 24px hsla(0, 0%, 0%, 0.35),
+    0 24px 52px hsla(0, 0%, 0%, 0.38);
+}

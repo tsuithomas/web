@@ -1,0 +1,58 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Ho Yin (Thomas) Tsui — Personal Website</title>
+    <meta
+      name="description"
+      content="Personal website of Ho Yin (Thomas) Tsui — Risk Management Science graduate from CUHK, born and raised in Hong Kong. Explore my background, coursework, journey, and ways to connect."
+    />
+    <meta property="og:title" content="Ho Yin (Thomas) Tsui — Personal Website" />
+    <meta
+      property="og:description"
+      content="Personal introduction, CUHK Risk Management Science coursework, milestones, and contact information."
+    />
+    <meta property="og:type" content="website" />
+    <meta property="og:url" content="https://tsuithomas.github.io/web/" />
+    <link rel="icon" type="image/svg+xml" href="%BASE_URL%favicon.svg" />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,400..700;1,9..144,400..600&family=JetBrains+Mono:wght@400;500&family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap"
+      rel="stylesheet"
+    />
+    <script>
+      // Restore clean route after GitHub Pages 404 redirect
+      (function () {
+        try {
+          var redirect = sessionStorage.getItem('spa-redirect');
+          if (redirect) {
+            sessionStorage.removeItem('spa-redirect');
+            if (redirect.startsWith('/web/')) {
+              window.history.replaceState(null, '', redirect);
+            }
+          }
+        } catch (e) {
+          // Ignore storage restrictions
+        }
+      })();
+      // Prevent flash of unstyled theme
+      (function () {
+        try {
+          var saved = localStorage.getItem('theme');
+          var prefersDark = window.matchMedia('(prefers-color-scheme: dark)').matches;
+          if (saved === 'dark' || (!saved && prefersDark)) {
+            document.documentElement.setAttribute('data-theme', 'dark');
+          }
+        } catch (e) {
+          // Ignore storage restrictions
+        }
+      })();
+    </script>
+  </head>
+  <body>
+    <div id="root"></div>
+    <script type="module" src="/src/main.jsx"></script>
+  </body>
+</html>

@@ -1,0 +1,161 @@
+.journey-toolbar {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: space-between;
+  gap: 1rem;
+  margin-bottom: 2.5rem;
+}
+
+.journey-timeline {
+  position: relative;
+  list-style: none;
+  display: flex;
+  flex-direction: column;
+  gap: 1.5rem;
+  padding-left: 2.25rem;
+}
+
+.journey-timeline::before {
+  content: '';
+  position: absolute;
+  left: 0.6rem;
+  top: 0.65rem;
+  bottom: 0.65rem;
+  width: 2px;
+  background-color: var(--border-strong);
+  border-radius: 2px;
+}
+
+.timeline-item {
+  position: relative;
+}
+
+.timeline-item__marker {
+  position: absolute;
+  left: -2.25rem;
+  top: 1.65rem;
+  width: 14px;
+  height: 14px;
+  border-radius: 50%;
+  background-color: var(--surface);
+  border: 3px solid var(--accent);
+  transform: translateX(calc(0.6rem - 6px));
+  z-index: 1;
+  transition: transform var(--duration-fast) var(--ease-out);
+}
+
+.timeline-item:hover .timeline-item__marker {
+  transform: translateX(calc(0.6rem - 6px)) scale(1.2);
+}
+
+.timeline-item__marker--experience {
+  border-color: var(--accent);
+}
+
+.timeline-item__marker--education {
+  border-color: var(--warm);
+}
+
+.timeline-item__marker--milestone {
+  border-color: var(--tone-slate-ink);
+}
+
+.timeline-card {
+  background-color: var(--surface);
+  border: 1px solid var(--border);
+  border-radius: var(--radius-md);
+  padding: 1.5rem 1.75rem;
+  box-shadow: var(--shadow-sm);
+  display: flex;
+  flex-direction: column;
+  gap: 0.7rem;
+  transition:
+    transform var(--duration-med) var(--ease-out),
+    box-shadow var(--duration-med) var(--ease-out),
+    border-color var(--duration-med) var(--ease-out);
+}
+
+.timeline-card:hover {
+  transform: translateY(-2px);
+  box-shadow: var(--shadow-md);
+  border-color: var(--border-strong);
+}
+
+.timeline-card__meta {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: space-between;
+  gap: 0.5rem 1rem;
+}
+
+.timeline-card__date {
+  font-family: var(--font-mono);
+  font-size: 0.82rem;
+  font-weight: 500;
+  color: var(--ink-muted);
+}
+
+.timeline-badge {
+  font-family: var(--font-mono);
+  font-size: 0.73rem;
+  font-weight: 500;
+  letter-spacing: 0.04em;
+  text-transform: uppercase;
+  padding: 0.22rem 0.62rem;
+  border-radius: var(--radius-full);
+}
+
+.timeline-badge--experience {
+  background-color: var(--tone-teal-bg);
+  color: var(--tone-teal-ink);
+}
+
+.timeline-badge--education {
+  background-color: var(--warm-soft);
+  color: var(--warm);
+}
+
+.timeline-badge--milestone {
+  background-color: var(--tone-slate-bg);
+  color: var(--tone-slate-ink);
+}
+
+.timeline-card__title {
+  font-family: var(--font-display);
+  font-size: 1.42rem;
+  font-weight: 500;
+  letter-spacing: -0.015em;
+  color: var(--ink);
+}
+
+.timeline-card__content {
+  font-size: 0.97rem;
+  line-height: 1.72;
+  color: var(--ink-secondary);
+}
+
+.timeline-card__location {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.35rem;
+  font-size: 0.84rem;
+  font-weight: 500;
+  color: var(--ink-muted);
+  margin-top: 0.15rem;
+}
+
+@media (max-width: 600px) {
+  .journey-timeline {
+    padding-left: 1.75rem;
+  }
+
+  .timeline-item__marker {
+    left: -1.75rem;
+  }
+
+  .timeline-card {
+    padding: 1.25rem 1.35rem;
+  }
+}
